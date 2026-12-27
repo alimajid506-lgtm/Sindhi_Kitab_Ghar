@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="sd" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#123d35">
+<title>سنڌي ڪتاب گهر | سنڌي ڪتابن جي ڊجيٽل لائبريري</title>
+<meta name="description" content="سنڌي ڪتاب گهر — سنڌي ادب، شاعري، تاريخ ۽ علم جا ڪتاب پڙهو ۽ ڊائونلوڊ ڪريو.">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+:root{--green:#174b3f;--green2:#226957;--gold:#d9a441;--ink:#18231f;--muted:#718078;--paper:#f7f6f1;--white:#fff;--line:#e7e8e1;--shadow:0 12px 35px #173e3010}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:'Vazirmatn','Noto Nastaliq Urdu',sans-serif}button,input,select,textarea{font:inherit}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
+.topbar{background:#10372f;color:#e8f1eb;font-size:13px;padding:8px 0}.topbar .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px}.logo{width:48px;height:48px;border-radius:15px;background:var(--green);display:grid;place-items:center;color:#fff;font-size:25px}.brand strong{display:block;font-size:20px;color:var(--green)}.brand small{color:var(--muted);font-size:11px}.navlinks{display:flex;gap:22px;color:#53625b;font-size:14px}.navlinks a:hover{color:var(--green)}.admin-btn,.primary{border:0;background:var(--green);color:#fff;border-radius:12px;padding:11px 17px;cursor:pointer;font-weight:700}.admin-btn:hover,.primary:hover{background:var(--green2)}
+.hero{background:linear-gradient(115deg,#103b32ed,#1b5b49ed),radial-gradient(circle at 15% 15%,#b98a3630,transparent 35%);color:#fff;padding:58px 0 54px;position:relative;overflow:hidden}.hero:after{content:"ڪتاب";position:absolute;left:4%;bottom:-55px;font-size:180px;color:#ffffff0b;font-weight:800;pointer-events:none}.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:40px}.eyebrow{color:#e8c77f;font-size:13px;font-weight:700;letter-spacing:.4px}.hero h1{font-size:clamp(30px,5vw,48px);line-height:1.5;margin:10px 0}.hero p{color:#d8e8df;line-height:2;margin:0 0 24px;max-width:650px}.searchbox{display:flex;background:#fff;border-radius:14px;padding:7px;max-width:610px;box-shadow:0 15px 35px #061f1830}.searchbox input{border:0;outline:0;flex:1;min-width:0;padding:10px 14px;color:var(--ink)}.searchbox button{border:0;background:var(--gold);color:#2c281c;border-radius:10px;padding:10px 22px;font-weight:800;cursor:pointer}.hero-note{margin-top:13px;color:#c7dcd1;font-size:12px}.hero-art{justify-self:center;position:relative;width:260px;height:240px}.book-stack{position:absolute;inset:20px 12px 0 12px;display:flex;align-items:end;justify-content:center;gap:8px;transform:rotate(-5deg)}.book{height:185px;width:72px;border-radius:5px 9px 9px 5px;box-shadow:8px 10px 15px #061e1740;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px;color:#fff;font-family:'Noto Nastaliq Urdu',serif;font-size:16px;border-right:5px solid #ffffff33}.book:nth-child(1){background:#b77b36;height:160px}.book:nth-child(2){background:#234f70;height:205px}.book:nth-child(3){background:#9c4b40;height:178px}.book:nth-child(4){background:#d0a94d;height:145px;color:#332817}
+section{padding:48px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:22px}.section-head h2{margin:0;color:var(--green);font-size:24px}.section-head p{margin:5px 0 0;color:var(--muted);font-size:13px}.count{font-size:12px;color:var(--muted)}
+.categories{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}.cat{background:#fff;border:1px solid var(--line);border-radius:15px;padding:18px 10px;text-align:center;cursor:pointer;transition:.2s}.cat:hover,.cat.active{border-color:#8eb2a3;background:#edf5ef;transform:translateY(-2px)}.cat .ico{font-size:25px}.cat b{display:block;margin-top:8px;font-size:13px;color:#30463c}
+.books-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.book-card{background:#fff;border:1px solid var(--line);border-radius:17px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}.cover{height:190px;display:grid;place-items:center;position:relative;background:linear-gradient(145deg,#e9e0ca,#d1c5a6);overflow:hidden}.cover img{width:100%;height:100%;object-fit:cover}.cover-placeholder{width:116px;height:150px;background:linear-gradient(145deg,#1b5949,#10382f);color:#fff;border-radius:4px 8px 8px 4px;box-shadow:8px 9px 15px #0002;display:flex;align-items:center;justify-content:center;text-align:center;padding:12px;font-family:'Noto Nastaliq Urdu',serif;font-size:18px;border-right:5px solid #ffffff30}.tag{position:absolute;top:12px;right:12px;background:#fffdf0;color:#72551d;border-radius:20px;padding:4px 10px;font-size:10px;font-weight:700}.card-body{padding:15px;display:flex;flex-direction:column;flex:1}.card-body h3{font-size:16px;margin:0 0 5px;color:#213c31}.author{font-size:12px;color:var(--muted)}.card-foot{display:flex;gap:8px;margin-top:15px}.card-foot button{flex:1;padding:9px 8px;border-radius:9px;font-size:12px}.read{border:1px solid #c9d9d0;background:#edf5ef;color:var(--green);cursor:pointer;font-weight:700}.download{border:0;background:var(--green);color:#fff;cursor:pointer;font-weight:700}.empty{grid-column:1/-1;text-align:center;background:#fff;border:1px dashed #cfd8d1;border-radius:16px;padding:38px;color:var(--muted)}
+.about{background:#eef2eb}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}.about h2{color:var(--green);font-size:25px}.about p{color:#5f6f65;line-height:2}.feature-list{display:grid;grid-template-columns:1fr 1fr;gap:12px}.feature{background:#fff;padding:15px;border-radius:12px;font-size:13px}.feature b{display:block;color:var(--green);margin-bottom:4px}
+footer{background:#10372f;color:#dce8df;padding:28px 0}.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer-inner small{color:#b8cec1}
+.modal{position:fixed;inset:0;background:#081c17a8;z-index:50;display:none;align-items:center;justify-content:center;padding:16px}.modal.show{display:flex}.dialog{background:#fff;border-radius:18px;width:min(620px,100%);max-height:90vh;overflow:auto;padding:22px}.dialog-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}.dialog h3{margin:0;color:var(--green)}.close{border:0;background:#edf1ed;border-radius:9px;padding:7px 11px;cursor:pointer}.field{display:grid;gap:6px;margin:12px 0}.field label{font-size:13px;font-weight:700;color:#43564b}.field input,.field select{border:1px solid #dce3dc;border-radius:10px;padding:11px;outline-color:#8ab09d;width:100%;background:#fff}.hint{font-size:11px;color:var(--muted);line-height:1.7}.form-actions{display:flex;gap:9px;margin-top:18px}.form-actions button{flex:1}.secondary{border:1px solid #d7e0d9;background:#f6f8f5;color:#42584c;border-radius:11px;padding:11px;cursor:pointer}
+.reader{width:min(900px,100%);height:min(88vh,850px);background:#fff;border-radius:15px;display:flex;flex-direction:column;overflow:hidden}.reader-head{padding:12px 16px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);gap:10px}.reader iframe{width:100%;height:100%;border:0}.reader-fallback{padding:30px;text-align:center;line-height:2}
+@media(max-width:850px){.hero-grid{grid-template-columns:1fr}.hero-art{display:none}.categories{grid-template-columns:repeat(3,1fr)}.books-grid{grid-template-columns:repeat(2,1fr)}.navlinks{display:none}.about-grid{grid-template-columns:1fr}}
+@media(max-width:480px){.nav{height:68px}.brand strong{font-size:17px}.admin-btn{padding:9px 12px;font-size:12px}.hero{padding:40px 0}.books-grid{gap:11px}.cover{height:150px}.card-body{padding:11px}.card-body h3{font-size:14px}.card-foot{flex-direction:column}.section-head h2{font-size:20px}.categories{gap:8px}.cat{padding:13px 5px}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>📚 سنڌي ٻولي، علم ۽ ادب جو ڊجيٽل خزانو</span><span>علم ورهايو، سنڌي پڙهو ❤️</span></div></div>
+<header><div class="wrap nav">
+<a class="brand" href="#"><span class="logo">ڪ</span><span><strong>سنڌي ڪتاب گهر</strong><small>سنڌي ڪتابن جي ڊجيٽل لائبريري</small></span></a>
+<nav class="navlinks"><a href="#home">هوم</a><a href="#categories">ڪيٽيگريون</a><a href="#books">ڪتاب</a><a href="#about">اسان بابت</a></nav>
+<button class="admin-btn" id="openAdmin">＋ ڪتاب شامل ڪريو</button>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><div class="eyebrow">سنڌي ادب جو آن لائين مرڪز</div><h1>ڪتابن جي دنيا ۾<br>ڀليڪار!</h1><p>سنڌي ٻوليءَ جا ڪتاب هڪ ئي جاءِ تي ڳوليو، پڙهو ۽ ڊائونلوڊ ڪريو. ادب، شاعري، تاريخ ۽ علم جا خزانا اوهان جي آڱرين تي.</p>
+<div class="searchbox"><input id="searchInput" type="search" placeholder="ڪتاب جو نالو، ليکڪ يا موضوع ڳوليو..."><button id="searchBtn">ڳوليو</button></div><div class="hero-note">پنهنجي پسند جو ڪتاب ڳولڻ لاءِ نالو لکو.</div></div>
+<div class="hero-art" aria-hidden="true"><div class="book-stack"><div class="book">سنڌي<br>ادب</div><div class="book">شاعري<br>جو گلشن</div><div class="book">سنڌ جي<br>تاريخ</div><div class="book">علم</div></div></div>
+</div></section>
+<section id="categories"><div class="wrap"><div class="section-head"><div><h2>ڪتابن جون ڪيٽيگريون</h2><p>پنهنجي دلچسپيءَ مطابق ڪتاب چونڊيو</p></div></div><div class="categories" id="categoryList"></div></div></section>
+<section id="books" style="padding-top:15px"><div class="wrap"><div class="section-head"><div><h2 id="bookHeading">سڀ ڪتاب</h2><p>سنڌي ڪتاب پڙهڻ ۽ ڊائونلوڊ ڪرڻ لاءِ</p></div><span class="count" id="bookCount"></span></div><div class="books-grid" id="booksGrid"></div></div></section>
+<section class="about" id="about"><div class="wrap about-grid"><div><div class="eyebrow" style="color:#a27a2d">اسان جو مقصد</div><h2>سنڌي ڪتاب، هر پڙهندڙ تائين</h2><p>سنڌي ڪتاب گهر جو مقصد سنڌي ٻوليءَ جي ڪتابن کي ڊجيٽل صورت ۾ پڙهندڙن تائين پهچائڻ آهي. هتي اوهان ادب، شاعري، تاريخ ۽ ٻين موضوعن جا ڪتاب ڳولي سگهو ٿا.</p></div><div class="feature-list"><div class="feature">📖 <b>آن لائين پڙهڻ</b>PDF ڪتاب برائوزر ۾ کوليو.</div><div class="feature">⬇️ <b>مفت ڊائونلوڊ</b>دستياب PDF فائل محفوظ ڪريو.</div><div class="feature">🔎 <b>آسان سرچ</b>عنوان يا ليکڪ سان ڳولا.</div><div class="feature">📚 <b>موضوع وار ڪتاب</b>ڪيٽيگري موجب ڪتاب ڳوليو.</div></div></div></section>
+</main>
+<footer><div class="wrap footer-inner"><div><strong>سنڌي ڪتاب گهر</strong><br><small>سنڌي ٻولي زنده آباد ❤️</small></div><small>© <span id="year"></span> سنڌي ڪتاب گهر — سڀ حق محفوظ</small></div></footer>
+
+<div class="modal" id="adminModal"><div class="dialog"><div class="dialog-head"><h3>نئون ڪتاب شامل ڪريو</h3><button class="close" data-close="adminModal">بند ✕</button></div>
+<form id="bookForm">
+<div class="field"><label>ڪتاب جو نالو *</label><input id="title" required placeholder="مثال: سنڌ جي تاريخ"></div>
+<div class="field"><label>ليکڪ جو نالو</label><input id="author" placeholder="ليکڪ جو نالو"></div>
+<div class="field"><label>ڪيٽيگري</label><select id="category"><option>ادب</option><option>شاعري</option><option>تاريخ</option><option>ناول</option><option>اسلامي ڪتاب</option><option>تعليم</option><option>ٻيا</option></select></div>
+<div class="field"><label>PDF فائل چونڊيو</label><input id="pdfFile" type="file" accept="application/pdf,.pdf"></div>
+<div class="field"><label>يا PDF جو آن لائين لنڪ</label><input id="pdfUrl" type="url" placeholder="https://example.com/book.pdf"></div>
+<div class="field"><label>ڪتاب جي سرورق جو لنڪ (اختياري)</label><input id="coverUrl" type="url" placeholder="https://example.com/cover.jpg"></div>
+<p class="hint">نوٽ: هتان شامل ڪيل ڪتاب هن برائوزر جي ڊوائيس تي محفوظ ٿيندا، سڀني وزيٽرن کي نظر نه ايندا. سڀني لاءِ ڪتاب شايع ڪرڻ لاءِ PDF ۽ ڪتاب جي ڄاڻ ويب سائيٽ جي فائلن ۾ شامل ڪري ٻيهر Publish ڪريو. فائل جي وڌ ۾ وڌ سائيز 15 MB آهي.</p>
+<div class="form-actions"><button class="primary" type="submit">ڪتاب محفوظ ڪريو</button><button class="secondary" type="button" data-close="adminModal">رد ڪريو</button></div>
+</form></div></div>
+<div class="modal" id="readerModal"><div class="reader"><div class="reader-head"><strong id="readerTitle">PDF پڙهڻ</strong><button class="close" data-close="readerModal">بند ✕</button></div><iframe id="pdfFrame" title="PDF ڪتاب"></iframe></div></div>
+<script>
+const categories=[['سڀ','📚'],['ادب','📜'],['شاعري','✒️'],['تاريخ','🏛️'],['ناول','📖'],['اسلامي ڪتاب','☪️'],['تعليم','🎓'],['ٻيا','🗂️']];
+const starterBooks=[];
+let activeCategory='سڀ', searchTerm='';
+const $=id=>document.getElementById(id);
+const escapeHtml=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function getBooks(){try{return JSON.parse(localStorage.getItem('sindhiKitabGharBooks')||'[]')}catch{return []}}
+function saveBooks(b){localStorage.setItem('sindhiKitabGharBooks',JSON.stringify(b))}
+function renderCategories(){
+ $('categoryList').innerHTML=categories.map(([name,icon])=>`<button class="cat ${activeCategory===name?'active':''}" data-cat="${escapeHtml(name)}"><span class="ico">${icon}</span><b>${escapeHtml(name)}</b></button>`).join('');
+ document.querySelectorAll('[data-cat]').forEach(btn=>btn.addEventListener('click',()=>{activeCategory=btn.dataset.cat;renderCategories();renderBooks()}));
+}
+function renderBooks(){
+ const books=[...starterBooks,...getBooks()];
+ const filtered=books.filter(b=>(activeCategory==='سڀ'||b.category===activeCategory)&&(`${b.title} ${b.author} ${b.category}`).toLowerCase().includes(searchTerm.toLowerCase()));
+ $('bookHeading').textContent=activeCategory==='سڀ'?'سڀ ڪتاب':activeCategory+' جا ڪتاب';
+ $('bookCount').textContent=filtered.length+' ڪتاب';
+ if(!filtered.length){$('booksGrid').innerHTML='<div class="empty"><div style="font-size:34px">📚</div><b>اڃا هتي ڪتاب موجود ناهن</b><p>ڪتاب شامل ڪريو يا ڳولا جا لفظ تبديل ڪريو.</p><button class="primary" onclick="document.getElementById(\\'adminModal\\').classList.add(\\'show\\')">پهريون ڪتاب شامل ڪريو</button></div>';return}
+ $('booksGrid').innerHTML=filtered.map((b,i)=>`<article class="book-card"><div class="cover">${b.cover?`<img src="${escapeHtml(b.cover)}" alt="${escapeHtml(b.title)}">`:`<div class="cover-placeholder">${escapeHtml(b.title)}</div>`}<span class="tag">${escapeHtml(b.category)}</span></div><div class="card-body"><h3>${escapeHtml(b.title)}</h3><div class="author">${escapeHtml(b.author||'ليکڪ ڄاڻايل ناهي')}</div><div class="card-foot"><button class="read" data-read="${escapeHtml(b.id)}">📖 پڙهو</button><button class="download" data-download="${escapeHtml(b.id)}">⬇ ڊائونلوڊ</button></div></div></article>`).join('');
+ document.querySelectorAll('[data-read]').forEach(btn=>btn.addEventListener('click',()=>openBook(btn.dataset.read,'read')));
+ document.querySelectorAll('[data-download]').forEach(btn=>btn.addEventListener('click',()=>openBook(btn.dataset.download,'download')));
+}
+function allBooks(){return [...starterBooks,...getBooks()]}
+function openBook(id,mode){
+ const b=allBooks().find(x=>x.id===id);if(!b)return;
+ if(!b.url){alert('هن ڪتاب جي PDF فائل موجود ناهي. Admin سيڪشن مان PDF فائل يا لنڪ شامل ڪريو.');return}
+ if(mode==='download'){const a=document.createElement('a');a.href=b.url;a.download=(b.title||'sindhi-book')+'.pdf';a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();return}
+ $('readerTitle').textContent=b.title;$('pdfFrame').src=b.url;$('readerModal').classList.add('show');
+}
+$('searchInput').addEventListener('input',e=>{searchTerm=e.target.value;renderBooks()});
+$('searchBtn').addEventListener('click',()=>{searchTerm=$('searchInput').value;renderBooks();$('books').scrollIntoView({behavior:'smooth'})});
+$('openAdmin').addEventListener('click',()=>$('adminModal').classList.add('show'));
+document.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>$(b.dataset.close).classList.remove('show')));
+document.querySelectorAll('.modal').forEach(m=>m.addEventListener('click',e=>{if(e.target===m)m.classList.remove('show')}));
+$('bookForm').addEventListener('submit',async e=>{
+ e.preventDefault();const file=$('pdfFile').files[0],url=$('pdfUrl').value.trim();
+ if(file&&file.size>15*1024*1024){alert('PDF فائل 15 MB کان ننڍي رکو.');return}
+ if(!file&&!url){alert('مهرباني ڪري PDF فائل يا PDF لنڪ ڏيو.');return}
+ let finalUrl=url;
+ if(file)finalUrl=URL.createObjectURL(file);
+ const book={id:'b'+Date.now(),title:$('title').value.trim(),author:$('author').value.trim(),category:$('category').value,cover:$('coverUrl').value.trim(),url:finalUrl,localFile:!!file};
+ const books=getBooks();books.unshift(book);
+ try{saveBooks(books)}catch{alert('برائوزر جي اسٽوريج ڀرجي وئي آهي. ننڍي PDF استعمال ڪريو.');return}
+ $('bookForm').reset();$('adminModal').classList.remove('show');renderBooks();alert('ڪتاب هن ڊوائيس جي برائوزر ۾ شامل ٿي ويو.');
+});
+$('year').textContent=new Date().getFullYear();
+renderCategories();renderBooks();
+</script>
+</body></html>
